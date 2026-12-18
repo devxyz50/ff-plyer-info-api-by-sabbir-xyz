@@ -19,8 +19,8 @@ def make_json_response(data: dict, status_code: int = 200) -> Response:
 def root():
     return make_json_response({
         "service": "Free Fire OB56 Player Info API (Vercel Ready)",
-        "developer": "riad vai",
-        "telegram": "https://t.me/TribhujBhai",
+        "developer": "@SABBIR_XYZ10",
+        "telegram": "https://t.me/dev_xyz1",
         "status": "online",
         "endpoint": "/info?uid={ff_uid}"
     })
