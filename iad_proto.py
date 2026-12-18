@@ -16,8 +16,8 @@ from Crypto.Util.Padding import pad, unpad
 # Registered Guest Account Credentials for JWT API Extraction
 GUEST_ACCOUNT_CONFIG = {
     "guest_account_info": {
-        "com.garena.msdk.guest_uid": "8581483001",
-        "com.garena.msdk.guest_password": "FR9LBMB6BNC75P627W1NR44L1YSCLUAZMKIAEGG4BEAN9M2F76SPPJFB66MZR1CV"
+        "com.garena.msdk.guest_uid": "8500337365",
+        "com.garena.msdk.guest_password": "Dkmsns_F279A127621FB82C"
     }
 }
 
